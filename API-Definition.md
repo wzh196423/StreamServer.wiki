@@ -10,8 +10,8 @@
     | serialNumber | string     ||
     | registerTime | date       ||
     | status       | int       ||
-    | roomId       | string     ||
-    | directStreamId| string    ||
+    | roomId       | int     ||
+    | directStreamId| int    ||
 
 * 获取所有相机信息，get请求
   * /getCameras -返回值：所有相机的list，包含所有字段
@@ -21,7 +21,7 @@
 
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
-    | cameraId        | string     ||
+    | cameraId        | int     ||
     | status        | int     ||
 
 
@@ -30,7 +30,7 @@
 
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
-    | cameraId        | string     ||
+    | cameraId        | int     ||
     | directStreamId        | string     ||
 
 ## 学校 /school
@@ -51,7 +51,7 @@
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
     | name         | string     ||
-    | schoolId     | string     ||
+    | schoolId     | int     ||
 
 * 获取所有校区信息，get请求
   * /getCampuses -返回值：所有校区的list，包含所有字段
@@ -63,7 +63,7 @@
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
     | name         | string     ||
-    | campusId     | string     ||
+    | campusId     | int     ||
 
 * 获取所有教室信息，get请求
   * /getRooms -返回值：所有教室的list，包含所有字段
@@ -77,8 +77,8 @@
     | title         | string     ||
     | description     | string     ||
     | teacherName     | string     ||
-    | channelId     | string     ||
-    | watchingNumber     | string     ||
+    | channelId     | int     ||
+    | watchingNumber     | int     ||
 
 * 获取所有直播间信息，get请求
   * /getLiveRooms -返回值：所有直播间的list，包含所有字段
@@ -112,7 +112,7 @@
     | usedStorage   | decimal     ||
     | cores       | int       ||
     | memory      | int    ||
-    | roomId       | string     ||
+    | roomId       | int     ||
 
 * 获取所有硬件服务器信息，get请求
   * /getServers -返回值：所有服务器的list，包含所有字段
@@ -123,7 +123,7 @@
 
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
-    | serverId        | string     ||
+    | serverId        | int     ||
     | port        | string     ||
 
 * 获取所有根服务器信息，get请求
@@ -135,7 +135,7 @@
 
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
-    | serverId        | string     ||
+    | serverId        | int     ||
     | port        | string     ||
     | maxStream | int       ||
     | rootServerId  | string ||
@@ -149,9 +149,9 @@
 
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
-    | liveServerId        | string     ||
+    | liveServerId        | int     ||
     | url        | string     ||
-    | liveRoomId | string       ||
+    | liveRoomId | int       ||
     | status  | int ||
 
 * 获取所有直推流信息，get请求
