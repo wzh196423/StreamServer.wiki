@@ -11,7 +11,6 @@
     | registerTime | date       ||
     | status       | int       ||
     | roomId       | string     ||
-    | status       | int       ||
     | directStreamId| string    ||
 
 * 获取所有相机信息，get请求
