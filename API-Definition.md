@@ -68,9 +68,9 @@
 * 获取所有教室信息，get请求
   * /getRooms -返回值：所有教室的list，包含所有字段
 
-## 直播间 /liveroom
+## 直播间 /liveRoom
 * 添加直播间，post请求
-  * /addLiveroom -返回值：生成条目的主键id
+  * /addLiveRoom -返回值：生成条目的主键id
 
     | 参数          | 类型       |  含义  |
     | --------     | -----:     | :----: |
