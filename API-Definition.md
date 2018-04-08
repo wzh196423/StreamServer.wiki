@@ -7,6 +7,7 @@
     | --------     | -----:     | :----: |
     | model        | string     ||
     | brand        | string     ||
+    | ip           | string     ||
     | serialNumber | string     ||
     | registerTime | date       ||
     | status       | int       ||
